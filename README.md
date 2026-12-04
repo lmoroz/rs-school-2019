@@ -1,2 +1,37 @@
 # rs-school-2019
-EPAM Rolling Scopes School (Frontend), 2019: JS &amp; algorithms tasks, merged with full history
+
+Учебные задачи курса **EPAM Rolling Scopes School (Frontend)**, осень 2019.
+
+На момент прохождения курса у меня было более 16 лет опыта в web-разработке. Основная часть этого опыта: фриланс и небольшие локальные команды, где я часто была единственным разработчиком и отвечала за все технические решения.
+
+Цель участия в школе:
+
+- систематизировать и дополнить уже имеющиеся знания и навыки;
+- закрыть пробелы в современных frontend-подходах;
+- освоить корпоративные практики разработки;
+- научиться работать в условиях командной разработки, code review и формализованных процессов.
+
+Курс стал моим входом в enterprise-разработку.
+
+## Задачи
+
+Каждая задача лежит в своей папке с полной историей коммитов из исходного репозитория (импорт через `git subtree`).
+Условие задачи описано в README внутри папки, решение в `src/`, проверка через `npm install && npm test` в папке задачи.
+
+| Папка | Задача |
+|---|---|
+| [zeros](zeros/) | Количество нулей в конце произведения факториалов и двойных факториалов |
+| [multiply](multiply/) | Умножение произвольно длинных чисел, заданных строками |
+| [brackets](brackets/) | Проверка сбалансированности скобок с настраиваемым набором пар |
+| [morse-decoder](morse-decoder/) | Декодер азбуки Морзе |
+| [expression-calculator](expression-calculator/) | Калькулятор арифметических выражений со скобками и приоритетами |
+| [sudoku](sudoku/) | Решатель судоку |
+| [guessing-game](guessing-game/) | Угадывание числа бинарным поиском |
+| [tic-tac-toe](tic-tac-toe/) | Логика игры «крестики-нолики» |
+| [doubly-linked-list](doubly-linked-list/) | Двусвязный список |
+| [priority-queue](priority-queue/) | Очередь с приоритетом на max-heap, TDD |
+| [finite-state-machine](finite-state-machine/) | Конечный автомат с историей undo/redo |
+
+## CodeJam
+
+[codejam-virtual-keyboard](https://github.com/lmoroz/codejam-virtual-keyboard): виртуальная клавиатура, отдельный репозиторий, [демо](https://lmoroz.github.io/codejam-virtual-keyboard/).
